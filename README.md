@@ -8,7 +8,7 @@ Use Python 3.12 and clone both private repositories into sibling directories. Ru
 
 ```sh
 git clone https://github.com/shohan98/bookhobe-backend.git ../bookhobe-backend
-git -C ../bookhobe-backend checkout --detach a7df03a6847d159e0ca0572b9b0722e25c9566da
+git -C ../bookhobe-backend checkout --detach a4eabef9aba893ead7e500a9be67ee9a24bb2687
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r ../bookhobe-backend/requirements.txt
