@@ -8,7 +8,7 @@ Use Python 3.12 and clone both private repositories into sibling directories. Ru
 
 ```sh
 git clone https://github.com/shohan98/bookhobe-backend.git ../bookhobe-backend
-git -C ../bookhobe-backend checkout --detach 19243335325500b6516b13fc810c88d5a8388d81
+git -C ../bookhobe-backend checkout --detach a7df03a6847d159e0ca0572b9b0722e25c9566da
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r ../bookhobe-backend/requirements.txt
@@ -23,4 +23,4 @@ Set BOOKHOBE_CORE to the absolute path of the companion repository if your works
 
 GET /api/business/summary uses the same bearer token as /api/business. Booking totals reflect confirmed appointments taking place this month. Plan usage reflects confirmations made this month, including cancellations and passenger allowances.
 
-An operator can run `python set_plan.py PROVIDER_UUID starter` to provision a verified purchase. Choices are free, starter, growth and business. The script rejects downgrades if the business must reduce its moderator count first. Plan changes are manual until a merchant integration and renewal events are configured.
+An operator can run `python set_plan.py PROVIDER_UUID starter` to provision a verified purchase. Choices are free, starter, growth and business. The script rejects downgrades if the business must reduce its moderator count or remove extra branches first. Plan changes are manual until a merchant integration and renewal events are configured.

@@ -23,6 +23,8 @@ def main():
         except Provider.DoesNotExist:
             parser.error("No matching provider.")
         _, limit = PLAN_LIMITS[args.plan]
+        if args.plan == "free" and provider.profile.get("branches"):
+            parser.error("Remove extra branches before switching to the Free plan.")
         if limit is not None and provider.members.filter(role="moderator").count() > limit:
             parser.error(f"Reduce active moderators to {limit} before switching plans.")
         provider.plan = args.plan
